@@ -41,3 +41,5 @@
     `}            `        
    `// ,"files": []  //remove this property for compile all *.ts files in directory/sub dir   `      
 `}       `
+
+5. NPM Grunt documentation [https://www.npmjs.com/package/grunt-ts](https://www.npmjs.com/package/grunt-ts)
