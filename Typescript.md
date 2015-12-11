@@ -28,6 +28,7 @@
 5. Typescript configuration file: tsconfig.json    
    - If you want run all the .ts files in the directory and sub directory, you need to remove the 'files' property from the tsconfig.json file.
    - All .ts files to --> .js file, you need to specify the output directory by --out property    
+   - OUT property empty ( "out":"") will generate corresponding .js files from .ts. 
 `{              `   
 
     `"compilerOptions": {       `	
@@ -35,7 +36,7 @@
         `"noImplicitAny": true,    `   		
         `"removeComments": true,   `    		
         `"preserveConstEnums": true, `    		
-        `"out": "ts/tsc.js",   `    		
+        `"out": "", // keep empty will generate files with respective.ts files  `    		
         `"sourceMap": true   `    		
     `}           `    	
    `// ,"files": []  //remove this property for compile all *.ts files in directory/sub dir   `      
