@@ -16,7 +16,7 @@
    - Keep args property empty in the tasks.json configuration file.
    - With no args, typescript compiler tsc will default take the tsconfig.json file as settings.   
 
-  `{`
+  `{`    
 	`"version": "0.1.0",	 `    
 	`"command": "tsc",`     
 	`"isShellCommand": true,`    
@@ -30,8 +30,7 @@
    - All .ts files to --> .js file, you need to specify the output directory by --out property    
    - OUT property empty ( "out":"") will generate corresponding .js files from .ts.    
  
-`{              `   
-
+`{              `       
     `"compilerOptions": {       `	
         `"module": "commonjs",   `    		
         `"noImplicitAny": true,    `   		
@@ -39,6 +38,6 @@
         `"preserveConstEnums": true, `    		
         `"out": "", // keep empty will generate files with respective.ts files  `    		
         `"sourceMap": true   `    		
-    `}           `    	
+    `}            `        
    `// ,"files": []  //remove this property for compile all *.ts files in directory/sub dir   `      
 `}       `
